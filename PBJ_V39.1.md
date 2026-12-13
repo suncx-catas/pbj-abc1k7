@@ -2,6 +2,8 @@
 
 > **Version:** PBJ V39.1 — 2026-06-18
 
+> ⚠️ **Coordinate under verification — ABC1K7 locus:** The Chr5 ~20 Mb coordinate cited here is under verification and should not be cited as settled. A candidate locus at Chr5 ~44.4 Mb (COCNU_11G011440) is being checked; no conclusion has been reached.
+
 **Running Title:** Decanalization and carbon reallocation in coconut
 
 Ninghuan You¹²†, Huangsheng Ling³†, Jing Chen³, Wenrao Li¹, Mengxing Huang⁴, Yu Zhang⁵, Hongxing Cao¹\*, Chengxu Sun¹\* (ORCID: 0009-0007-9841-9000)
